@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Все про коргі</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* КОЛЬОРИ: змініть тут */
+:root{--sky:#bfe3f2;--grass:#5f9e52;--ink:#23303a;--fur:#e0872f;--white:#fffaf2}
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
+header{background:var(--sky);text-align:center;padding:48px 16px 0;overflow:hidden}
+h1{font-size:clamp(2rem,7vw,3.6rem)}
+.lawn{border-bottom:48px solid var(--grass);margin:0 -16px;height:200px;position:relative}
+#dog{position:absolute;bottom:-12px;left:50%;width:220px;margin-left:-110px;background:none;border:0;cursor:pointer}
+#dog svg{display:block;width:100%;overflow:visible}
+.body{animation:bob .6s ease-in-out infinite}
+.tail{transform-origin:42px 70px;animation:wag .3s ease-in-out infinite alternate}
+.leg{animation:step .6s ease-in-out infinite alternate}
+.leg.b{animation-delay:-.6s}
+#dog.jump{animation:jump .7s ease-out}
+@keyframes bob{50%{transform:translateY(4px)}}
+@keyframes wag{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+@keyframes step{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
+@keyframes jump{45%{transform:translateY(-70px) rotate(-8deg)}}
+main{max-width:680px;margin:auto;padding:24px 20px}
+section{padding:24px 0}
+h2{font-size:1.4rem;margin-bottom:12px}
+li{margin-bottom:6px}
+footer{text-align:center;padding:24px;background:var(--grass);color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+nav{position:sticky;top:0;background:var(--ink);padding:8px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;z-index:2}
+nav a{color:#fff}
+section{scroll-margin-top:96px}
+h3{margin:16px 0 4px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px}
+figure{margin:0;font-size:.85rem}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e6ddd0;border-radius:8px}
+table{width:100%;border-collapse:collapse}
+td{border-bottom:1px solid #ddd;padding:6px 4px;vertical-align:top}
+nav{background:var(--white);gap:8px;padding:12px;box-shadow:0 2px 8px #23303a22}
+nav a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:700;padding:6px 14px;border-radius:999px;background:#fff;border:2px solid var(--fur);transition:background .2s,transform .2s}
+nav a:hover,nav a:focus-visible,nav a.on{background:var(--fur);transform:translateY(-2px)}
+nav{flex-wrap:nowrap;justify-content:center;gap:clamp(3px,1.5vw,8px);padding:12px 6px}
+nav a{white-space:nowrap;font-size:clamp(.6rem,2.9vw,.9rem);padding:6px clamp(7px,2.4vw,14px)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Коргі: маленькі лапи, великий характер</h1>
+  <p>Натисніть на песика, щоб він підстрибнув</p>
+  <div class="lawn">
+    <button id="dog" aria-label="Коргі, натисніть, щоб підстрибнув">
+      <svg viewBox="0 0 220 150">
+        <g fill="#fffaf2" stroke="#23303a" stroke-width="3">
+          <rect class="leg" x="55" y="100" width="18" height="38" rx="9"/>
+          <rect class="leg b" x="78" y="100" width="18" height="38" rx="9"/>
+          <rect class="leg" x="125" y="100" width="18" height="38" rx="9"/>
+          <rect class="leg b" x="148" y="100" width="18" height="38" rx="9"/>
+        </g>
+        <g class="body" stroke="#23303a" stroke-width="3">
+          <ellipse class="tail" cx="38" cy="64" rx="10" ry="16" fill="#e0872f"/>
+          <rect x="35" y="60" width="140" height="58" rx="29" fill="#e0872f"/>
+          <path d="M135 40L132 4L162 28ZM176 28L204 6L202 46Z" fill="#e0872f"/>
+          <circle cx="168" cy="55" r="34" fill="#e0872f"/>
+          <ellipse cx="180" cy="68" rx="24" ry="18" fill="#fffaf2"/>
+          <path d="M180 76q4 22 14 4" fill="#ee7d8c"/>
+          <g fill="#23303a"><circle cx="158" cy="48" r="4"/><circle cx="182" cy="46" r="4"/><circle cx="192" cy="62" r="6"/></g>
+        </g>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<nav><a href="#history">Історія</a><a href="#traits">Порода</a><a href="#pros">Плюси та мінуси</a><a href="#care">Догляд</a><a href="#cost">Вартість</a></nav>
+<!-- ТЕКСТИ: змінюйте все нижче під себе -->
+<main>
+<section id="history"><h2>Історія походження</h2>
+<p>Коргі вивели у Вельсі як пастухів: низький пес кусав корів за ноги й ухилявся від копит. За легендою, на коргі їздили феї. У 1920-х породу почали показувати на виставках, а в 1934 році пемброка й кардигана визнали окремими породами. Світову славу принесла королівська родина: з 1933 року коргі жили в майбутньої Єлизавети II.</p>
+<div class="photos">
+<figure><img src="history1.jpg" alt="Коргі 1930-х років"><figcaption>Виставкові коргі, 1930-ті</figcaption></figure>
+<figure><img src="history2.jpg" alt="Принцеса Єлизавета з коргі"><figcaption>Принцеса Єлизавета з коргі</figcaption></figure>
+<figure><img src="history3.jpg" alt="Коргі-пастух"><figcaption>Коргі на фермі у Вельсі</figcaption></figure>
+</div></section>
+<section id="traits"><h2>Порода та характер</h2><table>
+<tr><td>Зріст</td><td>близько 25–30 см</td></tr><tr><td>Вага</td><td>близько 10–17 кг, кардиган більший</td></tr>
+<tr><td>Тривалість життя</td><td>12–15 років</td></tr><tr><td>Шерсть</td><td>подвійна, сильно линяє</td></tr>
+<tr><td>Характер</td><td>розумний, енергійний, товариський, голосистий</td></tr></table>
+<h3>Чи підходить вам коргі</h3>
+<p>Так, якщо готові щодня гуляти близько години, займатися дресируванням і миритися з шерстю. Ні, якщо пес подовгу буде сам або вам потрібна тиша. У квартирі жити може, за достатньої активності.</p></section>
+<section id="pros"><h2>Плюси та мінуси</h2>
+<h3>Плюси</h3><ul><li>Легко вчиться.</li><li>Компактний і дружній.</li><li>Веселий компаньйон для прогулянок і поїздок.</li></ul>
+<h3>Мінуси</h3><ul><li>Багато шерсті та гавкоту.</li><li>Схильний переїдати.</li><li>Може «пасти» дітей, хапаючи за ноги.</li></ul>
+<h3>Поїздки та перельоти</h3><ul>
+<li><b>Місто й авто:</b> повідець, для авто переноска або спеціальний ремінь. Правила громадського транспорту залежать від міста.</li>
+<li><b>Поїзд:</b> умови залежать від розміру пса й типу вагона, інколи треба викупити все купе. Перевірте правила Укрзалізниці перед купівлею квитка.</li>
+<li><b>Літак:</b> у салон зазвичай беруть тварин до 8 кг разом із переноскою, тож дорослий коргі летить у багажному відсіку, якщо авіакомпанія це дозволяє. Повітряний простір України закритий, тому виліт лише з інших країн.</li>
+<li><b>До ЄС:</b> мікрочип, щеплення від сказу, аналіз на антитіла (кров не раніше ніж через 30 днів після щеплення, потім 90 днів очікування) та ветеринарний сертифікат. Плануйте щонайменше за 4 місяці.</li></ul></section>
+<section id="care"><h2>Догляд і здоров’я</h2><h3>Догляд</h3><ul>
+<li>2–3 прогулянки на день, ігри та команди.</li><li>Вичісування 2–3 рази на тиждень, під час линяння щодня.</li>
+<li>Порції за вагою, мінімум ласощів.</li><li>Кігті, зуби та вуха перевіряти регулярно.</li><li>Щеплення, обробка від паразитів, щорічний огляд.</li></ul>
+<h3>Ризики для здоров’я</h3><ul>
+<li><b>Хвороби міжхребцевих дисків:</b> уникайте ожиріння та частих стрибків.</li>
+<li><b>Дисплазія кульшових суглобів.</b></li><li><b>Дегенеративна мієлопатія:</b> спитайте заводчика про ДНК-тест батьків.</li>
+<li><b>Хвороби очей,</b> зокрема атрофія сітківки.</li></ul>
+<p>Якщо пес раптом тягне лапи, кричить від болю чи не може встати, терміново до ветеринара.</p></section>
+<section id="cost"><h2>Вартість і перші кроки</h2><h3>Вартість життя в Україні</h3>
+<p>Орієнтовні суми, залежать від міста, корму та клініки.</p><table>
+<tr><td>Цуценя</td><td>приблизно 12 000–67 000 грн за оголошеннями на OLX</td></tr>
+<tr><td>Старт: лежак, миски, повідець, переноска</td><td>3 000–8 000 грн</td></tr>
+<tr><td>Корм і ласощі на місяць</td><td>1 500–3 500 грн</td></tr>
+<tr><td>Ветеринар і паразити на рік</td><td>5 000–12 000 грн</td></tr>
+<tr><td>Грумінг за візит</td><td>800–1 800 грн</td></tr></table>
+<p>Відкладайте також резерв на лікування.</p>
+<h3>Перші кроки</h3><ul>
+<li>Обирайте перевіреного заводчика з документами КСУ та побачте матір цуценяти.</li>
+<li>Підготуйте дім: килимки на слизькій підлозі, сховані дроти.</li>
+<li>З перших тижнів привчайте до людей, звуків і переноски.</li></ul></section>
+</main>
+<footer>Зроблено з любов’ю до коргі</footer>
+
+<script>
+const dog = document.getElementById('dog');
+dog.addEventListener('click', () => dog.classList.add('jump'));
+dog.addEventListener('animationend', e => { if (e.animationName === 'jump') dog.classList.remove('jump'); });
+const chips=document.querySelectorAll('nav a');
+chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('on'));c.classList.add('on')}));
+</script>
+</body>
+</html>
